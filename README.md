@@ -14,7 +14,7 @@
 
 ---
 
- Currently Working on: **:floppy_disk: Raspberry Pi 5 Home Server**
+ Currently Working on: **Home Server Rack**
 
 ### [Check out my Website!](https://www.michaeljanderson.net)
 
